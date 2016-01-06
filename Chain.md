@@ -9,7 +9,7 @@ Each link has a position and an orientation, that are stored in its transformati
 Moreover, each link represents a motor (currently revolute with one degree of freedom), that moves the next links.
 
 Let's consider the 2D robot below :
-![](chain.png)
+![](https://github.com/Phylliade/ikpy/blob/dev/tutorials/ikpy/chain.png)
 
 The first link (called the "Origin" link) is the origin of the frame, at position (0, 0, 0).
 The last link is the end effector of the chain. Being the last link, its degree of freedom is purely virtual and has no interest : this link can't move anything. It's just here to have a position.
@@ -31,7 +31,7 @@ Chain([originlink, link1, link2, endlink])
 ```
 
 ## From an URDF file
-Jump to the dedicated [page]([this guide](https://github.com/Phylliade/ikpy/blob/master/tutorials/ikpy/URDF.md)!
+Jump to the dedicated [page](https://github.com/Phylliade/ikpy/blob/master/tutorials/ikpy/URDF.md)!
 
 # The mask of active links
 Sometimes, you will want some links to appear in your chain, but not to be managed by inverse kinematics.
