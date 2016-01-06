@@ -1,7 +1,7 @@
 # IKPy wiki #
 * [Getting started](https://github.com/Phylliade/ikpy/wiki)
 
-* Concepts
+* IKPy Concepts
   * [Chain](https://github.com/Phylliade/ikpy/wiki/Chain)
   * [Link](https://github.com/Phylliade/ikpy/wiki/Link)
   * [URDF import](https://github.com/Phylliade/ikpy/wiki/URDF)
