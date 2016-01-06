@@ -15,7 +15,7 @@ One great feature of IKPy is that you can create your chains from a URDF file. I
 my_chain = Chain.from_urdf_file("poppy_ergo.URDF")
 ```
 
-To discover more advanced features of URDF parsing, go to the dedicated [page](https://github.com/Phylliade/ikpy/blob/master/tutorials/ikpy/URDF.md).
+To discover more advanced features of URDF parsing, go to the dedicated [page](https://github.com/Phylliade/ikpy/wiki/URDF).
 
 # Getting the position of your chain (aka Forward Kinematics, aka FK)
 Just call the `forward_kinematics` method of your chain using  the positions of each joint.
@@ -83,4 +83,4 @@ my_chain.plot(my_chain.inverse_kinematics([
 
 The `show` argument is just a shortcut that will call `matplotlib.pyplot.show()` for you if set to `True`. It is set to `False` by default.
 
-To use advanced plotting functions, such as displaying multiple chains on the same figure, follow [this guide](https://github.com/Phylliade/ikpy/blob/master/tutorials/ikpy/plotting.md).
+To use advanced plotting functions, such as displaying multiple chains on the same figure, follow [this guide](https://github.com/Phylliade/ikpy/wiki/Plotting).
