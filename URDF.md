@@ -1,6 +1,6 @@
 # URDF parsing and importing #
 
-URDF parsing is done via the class method `from_urdf_file`.
+URDF parsing is done via the class method `from_urdf_file` of the `Chain` class.
 
 There are multiple things to consider to parse a URDF file :
 
