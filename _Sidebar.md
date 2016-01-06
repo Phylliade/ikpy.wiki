@@ -1,4 +1,4 @@
-IKPy wiki
+# IKPy wiki #
 * [Getting started](https://github.com/Phylliade/ikpy/wiki)
 
 * Concepts
