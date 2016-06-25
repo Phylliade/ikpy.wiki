@@ -9,5 +9,7 @@
   * [Plotting](https://github.com/Phylliade/ikpy/wiki/Plotting)
 * Using IKPy with the Poppy robots
   * [Pypot integration](https://github.com/Phylliade/ikpy/wiki/Pypot-integration)
+  * [Ergo Jr example](https://github.com/Phylliade/ikpy/blob/dev/tutorials/ikpy/Inverse%20Kinematics%20with%20ErgoJr.ipynb)
+
 
 * [Contributing](https://github.com/Phylliade/ikpy/wiki/Contributing)
