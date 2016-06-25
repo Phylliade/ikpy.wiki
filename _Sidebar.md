@@ -7,5 +7,7 @@
   * [Inverse Kinematics](https://github.com/Phylliade/ikpy/wiki/Inverse-Kinematics)
   * [URDF import](https://github.com/Phylliade/ikpy/wiki/URDF)
   * [Plotting](https://github.com/Phylliade/ikpy/wiki/Plotting)
+* Using IKPy with the Poppy robots
+  * [Pypot integration](https://github.com/Phylliade/ikpy/wiki/Pypot-integration)
 
 * [Contributing](https://github.com/Phylliade/ikpy/wiki/Contributing)
