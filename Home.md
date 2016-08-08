@@ -30,12 +30,10 @@ Just pass your frame matrix (a 4x4 [orientation + translation matrix](https://en
 
 For example, with a target position of [2, 2, 2] and an orientation matrix being the identity :
 ```
-my_chain.inverse_kinematics([
-                             [1, 0, 0, 2],
+my_chain.inverse_kinematics([[1, 0, 0, 2],
                              [0, 1, 0, 2],
                              [0, 0, 1, 2],
-                             [0, 0, 0, 1]
-                            ])
+                             [0, 0, 0, 1]])
 ```
 Would return :
 ```
