@@ -64,12 +64,16 @@ You can display your kinematic chain using the `plot` method of your chain objec
 
 Here we use the position given by the `inverse_kinematics` :
 ```
+import matplotlib.pyplot
+from mpl_toolkits.mplot3d import Axes3D
+ax = matplotlib.pyplot.figure().add_subplot(111, projection='3d')
+
 my_chain.plot(my_chain.inverse_kinematics([
     [1, 0, 0, 2],
     [0, 1, 0, 2],
     [0, 0, 1, 2],
     [0, 0, 0, 1]
-    ]), show=True)
+    ]), ax)
 ```
 
 The `show` argument is just a shortcut that will call `matplotlib.pyplot.show()` for you if set to `True`. It is set to `False` by default.
