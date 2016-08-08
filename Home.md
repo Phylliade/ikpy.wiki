@@ -19,19 +19,10 @@ To discover more advanced features of URDF parsing, go to the dedicated [page](h
 # Getting the position of your chain (aka Forward Kinematics, aka FK)
 Just call the `forward_kinematics` method of your chain using  the positions of each joint.
 ```
-my_chain.forward_kinematics([  0.00000000e+00,  -7.83311388e-01,  -1.13929769e+00,
-         8.39373996e-01,   6.05357632e-05,   7.31474063e-01,
-         0.00000000e+00)
+my_chain.forward_kinematics([0] * 7)
 ```
 
-Would return :
-```
-[[1, 0, 0, 2],
-[0, 1, 0, 2],
-[0, 0, 1, 2],
-[0, 0, 0, 1]]
-```
-which is a 4x4 transformation matrix.  
+This returns a 4x4 transformation matrix given the position in space and orientation of the tip of your chain. 
 If you don't know about these matrixes, go to the section 'Using homogeneous coordinates' below.
 
 # Setting the position of your chain (aka Inverse Kinematics, aka IK)
