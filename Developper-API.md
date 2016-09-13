@@ -15,7 +15,7 @@ inverse_kinematics_method(self, target, starting_nodes_angles=initial_position, 
 Once this is done, you just have to add your function to the dict of IK methods, also in the [IK module](https://github.com/Phylliade/ikpy/blob/master/src/ikpy/inverse_kinematics.py) 
 ```python
 ik_methods = {
-    "optimization": inverse_kinematic_optimization
+    "my_method": inverse_kinematic_method
 }
 ```
 For example, the default method:
