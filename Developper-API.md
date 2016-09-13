@@ -18,5 +18,10 @@ ik_methods = {
     "my_method": inverse_kinematic_method
 }
 ```
+The user can then choose this method in the `inverse_kinematics` function:
+```
+chain.inverse_kinematics(target, method="my_method")
+```
+
 For example, the default method:
 http://ikpy.readthedocs.io/en/latest/inverse_kinematics.html
