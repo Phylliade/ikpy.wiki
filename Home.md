@@ -16,6 +16,33 @@ my_chain = Chain.from_urdf_file("poppy_ergo.URDF")
 
 To discover more advanced features of URDF parsing, go to the dedicated [page](https://github.com/Phylliade/ikpy/wiki/URDF).
 
+## Creating a chain manually
+If you do not want to mess with URDF files (yet), you can create your chains manually:
+```python
+from ikpy.chain import Chain
+from ikpy.link import OriginLink, URDFLink
+
+left_arm_chain = Chain(name='left_arm', links=[
+    OriginLink(),
+    URDFLink(
+      name="shoulder",
+      translation_vector=[-10, 0, 5],
+      orientation=[0, 1.57, 0],
+      rotation=[0, 1, 0],
+    ),
+    URDFLink(
+      name="elbow",
+      translation_vector=[25, 0, 0],
+      rotation=[0, 1, 0],
+    ),
+    URDFLink(
+      name="wrist",
+      translation_vector=[22, 0, 0],
+      rotation=[0, 1, 0],
+    )
+])
+```
+
 # Getting the position of your chain (aka Forward Kinematics, aka FK)
 Just call the `forward_kinematics` method of your chain using  the positions of each joint.
 ```
