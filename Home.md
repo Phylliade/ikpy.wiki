@@ -106,6 +106,6 @@ my_chain.plot(my_chain.inverse_kinematics([
 matplotlib.pyplot.show()
 ```
 For example : 
-![](https://github.com/Phylliade/ikpy/blob/master/tutorials/ikpy/assets/plotting.png)
+![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/plotting.png)
 
 To use advanced plotting functions, such as displaying multiple chains on the same figure, follow [this guide](https://github.com/Phylliade/ikpy/wiki/Plotting).
