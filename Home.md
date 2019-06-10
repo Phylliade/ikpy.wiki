@@ -5,7 +5,7 @@ You can test a live version in the corresponding [IPython Notebook](https://gith
 
 # The Chain object
 
-The [`Chain`](https://github.com/Phylliade/ikpy/blob/dev/src/ikpy/chain.py) is the main object you will work with : It is a list of links you can move, inspect, and plot.
+The [`Chain`](https://github.com/Phylliade/ikpy/blob/master/src/ikpy/chain.py) is the main object you will work with : It is a list of links you can move, inspect, and plot.
 
 
 ## Creating a chain from a URDF file
