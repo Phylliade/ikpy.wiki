@@ -21,7 +21,7 @@ matplotlib.pyplot.show()
 ```
 
 For example : 
-![](https://github.com/Phylliade/ikpy/blob/master/tutorials/ikpy/assets/plotting.png)
+![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/plotting.png)
 
 ## Creating an `axes` object
 To create an `axes` object, you can use this snippet :
