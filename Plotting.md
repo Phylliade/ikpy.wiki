@@ -21,7 +21,7 @@ matplotlib.pyplot.show()
 ```
 
 For example : 
-![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/plotting.png)
+![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/precreated_robot.png)
 
 ## Creating an `axes` object
 To create a 3D 0`axes` object, you should use the `ikpy.plot.init_3d_figure` function
