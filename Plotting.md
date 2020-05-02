@@ -24,15 +24,7 @@ For example :
 ![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/plotting.png)
 
 ## Creating an `axes` object
-To create an `axes` object, you can use this snippet :
-```
-# Import the 3D packages of matplotlib
-import matplotlib.pyplot
-from mpl_toolkits.mplot3d import Axes3D
-
-# Create your axes object
-ax = matplotlib.pyplot.figure().add_subplot(111, projection='3d')
-```
+To create a 3D 0`axes` object, you should use the `ikpy.plot.init_3d_figure` function
 
 # Plotting a target with your chain
 For inverse kinematics, it can be useful to display the target of your chain along of your chain.
