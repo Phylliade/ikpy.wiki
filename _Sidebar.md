@@ -11,8 +11,7 @@
 
 * Using IKPy with the Poppy robots
   * [Pypot integration](https://github.com/Phylliade/ikpy/wiki/Pypot-integration)
-  * [Ergo Jr example](https://github.com/Phylliade/ikpy/blob/master/tutorials
-/Inverse%20Kinematics%20with%20ErgoJr.ipynb)
+  * [Ergo Jr example](https://github.com/Phylliade/ikpy/blob/master/tutorials/Inverse%20Kinematics%20with%20ErgoJr.ipynb)
 
 
 * [Developer API](https://github.com/Phylliade/ikpy/wiki/Developper-API)
