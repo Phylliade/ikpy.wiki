@@ -34,6 +34,8 @@ ik = baxter_left_arm_chain.inverse_kinematics(
     orientation_mode=orientation_axis)
 ```
 
+We see that the arm's X axis (in green) is aligned with the absolute referential's Z axis (in orange):
+
 ![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/orientation_one_axis.png)
 
 ## Orientation on a full referential
@@ -52,6 +54,8 @@ ik = baxter_left_arm_chain.inverse_kinematics(
     target_orientation=target_orientation,
     orientation_mode="all")
 ```
+
+We see that the arm frame's axes are all aligned with the absolute axes (in green/light blue/orange):
 
 ![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/orientation_full_frame.png)
 
