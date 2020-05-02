@@ -5,8 +5,10 @@
   * [Chain](https://github.com/Phylliade/ikpy/wiki/Chain)
   * [Link](https://github.com/Phylliade/ikpy/wiki/Link)
   * [Inverse Kinematics](https://github.com/Phylliade/ikpy/wiki/Inverse-Kinematics)
+  * [IK with Orientation](https://github.com/Phylliade/ikpy/wiki/Orientation)
   * [URDF import](https://github.com/Phylliade/ikpy/wiki/URDF)
   * [URDF utils](https://github.com/Phylliade/ikpy/wiki/URDF-Utils)
+  * [Precreated chains](https://github.com/Phylliade/ikpy/wiki/Using-pre-created-chains)
   * [Plotting](https://github.com/Phylliade/ikpy/wiki/Plotting)
 
 * Using IKPy with the Poppy robots
