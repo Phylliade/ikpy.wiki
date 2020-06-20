@@ -4,7 +4,6 @@
 * IKPy Concepts
   * [Chain](https://github.com/Phylliade/ikpy/wiki/Chain)
   * [Link](https://github.com/Phylliade/ikpy/wiki/Link)
-  * [Inverse Kinematics](https://github.com/Phylliade/ikpy/wiki/Inverse-Kinematics)
   * [IK with Orientation](https://github.com/Phylliade/ikpy/wiki/Orientation)
   * [URDF import](https://github.com/Phylliade/ikpy/wiki/URDF)
   * [URDF utils](https://github.com/Phylliade/ikpy/wiki/URDF-Utils)
