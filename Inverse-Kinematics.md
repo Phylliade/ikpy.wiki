@@ -11,7 +11,7 @@ Inverse Kinematics is provided by the following functions:
 The two functions share the same implementations, `Chain.inverse_kinematics` is a end-user function to the technical `Chain.inverse_kinematics_frame`
 
 The `inverse_kinematics` function is easy to use. It takes a parameter for each target (position, orientation etc.).
-For example, to get IK on a target position:
+For example, to get the IK on a target position:
 
 ```
 # Compute the inverse kinematics with position
