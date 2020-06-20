@@ -20,5 +20,7 @@ ik = baxter_left_arm_chain.inverse_kinematics(
 )
 ```
 
+This function supports more advanced functionalities with the orientation. For more information, see the [dedicated section](https://github.com/Phylliade/ikpy/wiki/Orientation)
+
 The `inverse_kinematics_frame` is a technical function used internally by the library, and used itself by 
 For the record, it takes a full target in homogeneous coordinates (which encompasses both position and orientation)
