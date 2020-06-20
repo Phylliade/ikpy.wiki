@@ -55,7 +55,6 @@ This returns a 4x4 transformation matrix given the position in space and orienta
 If you don't know about these matrixes, go to the section 'Using homogeneous coordinates' below.
 
 # Setting the position of your chain (aka Inverse Kinematics, aka IK)
-Just pass your frame matrix (a 4x4 [orientation + translation matrix](https://en.wikipedia.org/wiki/Transformation_matrix#Other_kinds_of_transformations)) to the `inverse_kinematics` method of your chain.
 
 For example, with a target position of [2, 2, 2] and an orientation matrix being the identity :
 ```
@@ -67,6 +66,8 @@ Would return :
 ```
 
 To have more information about the Inverse Kinematics options, follow this [link](https://github.com/Phylliade/ikpy/wiki/Inverse-Kinematics).
+
+You can also just pass your frame matrix returned by the `forward_kinematics` method to `inverse_kinematics_frame`.
 
 # Plotting your chain
 You can display your kinematic chain using the `plot` method of your chain object and passing the position of each joint of your chain.
