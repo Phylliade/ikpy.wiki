@@ -24,3 +24,4 @@ This function supports more advanced functionalities with the orientation. For m
 
 The `inverse_kinematics_frame` is a technical function used internally by the library, and used itself by 
 For the record, it takes a full target in homogeneous coordinates (which encompasses both position and orientation)
+It's useful to use with conjunction with `forward_kinematics` function, which already returns a homogeneous coordinates matrix.
