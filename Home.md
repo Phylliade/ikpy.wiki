@@ -20,6 +20,8 @@ Pre-created JSON chains can be imported in one line. For example, to create the 
 baxter_left_arm_chain = Chain.from_json_file("../resources/baxter/baxter_left_arm.json")
 ```
 
+Go [here](https://github.com/Phylliade/ikpy/wiki/Using-pre-created-chains) for more info
+
 ## Creating a chain from a URDF file
 One great feature of IKPy is that you can create your chains from a URDF file. If your file is URDF-compliant, it will work!
 ```
