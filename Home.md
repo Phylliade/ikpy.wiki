@@ -52,7 +52,10 @@ my_chain.forward_kinematics([0] * 7)
 ```
 
 This returns a 4x4 transformation matrix given the position in space and orientation of the tip of your chain. 
-If you don't know about these matrixes, go to the section 'Using homogeneous coordinates' below.
+This matrix is in homogeneous coordinates:
+
+* `matrix[:3, :3]` (first 3 rows and 3 columns) is the orientation of the end effector
+* `matrix[:3, 3]` (first 3 rows of the last column) is the position of the end-effector
 
 # Setting the position of your chain (aka Inverse Kinematics, aka IK)
 
@@ -78,12 +81,7 @@ import matplotlib.pyplot
 from mpl_toolkits.mplot3d import Axes3D
 ax = matplotlib.pyplot.figure().add_subplot(111, projection='3d')
 
-my_chain.plot(my_chain.inverse_kinematics([
-    [1, 0, 0, 2],
-    [0, 1, 0, 2],
-    [0, 0, 1, 2],
-    [0, 0, 0, 1]
-    ]), ax)
+my_chain.plot(my_chain.inverse_kinematics([2, 2, 2]), ax)
 matplotlib.pyplot.show()
 ```
 For example : 
