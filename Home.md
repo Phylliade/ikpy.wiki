@@ -59,10 +59,7 @@ Just pass your frame matrix (a 4x4 [orientation + translation matrix](https://en
 
 For example, with a target position of [2, 2, 2] and an orientation matrix being the identity :
 ```
-my_chain.inverse_kinematics([[1, 0, 0, 2],
-                             [0, 1, 0, 2],
-                             [0, 0, 1, 2],
-                             [0, 0, 0, 1]])
+my_chain.inverse_kinematics([2, 2, 2])
 ```
 Would return :
 ```
@@ -70,23 +67,6 @@ Would return :
 ```
 
 To have more information about the Inverse Kinematics options, follow this [link](https://github.com/Phylliade/ikpy/wiki/Inverse-Kinematics).
-
-## Using homogeneous coordinates
-If you don't know these coordinates and the 4x4 matrix seems repelling, this section is for you!
-
-This matrix is just a simple way to store a translation and a rotation.
-To use such matrixes, there is an helper `geometry_utils.to_transformation_matrix(translation_vector, orientation_matrix)` function that will compute this matrix for you :
-```
-my_chain.inverse_kinematics(geometry_utils.to_transformation_matrix(
-    [2, 2, 2],
-    [[1, 0, 0],
-    [0, 1, 0],
-    [0, 0, 1]]))
-```
-Would return exactly the exact same thing as the previous section.
-
-
-Note that the orientation_matrix parameter is optional.
 
 # Plotting your chain
 You can display your kinematic chain using the `plot` method of your chain object and passing the position of each joint of your chain.
