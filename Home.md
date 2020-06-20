@@ -8,6 +8,14 @@ You can test a live version in the corresponding [IPython Notebook](https://gith
 The [`Chain`](https://github.com/Phylliade/ikpy/blob/master/src/ikpy/chain.py) is the main object you will work with : It is a list of links you can move, inspect, and plot.
 
 
+## Importing a pre-created JSON chain.
+
+Pre-created JSON chains can be imported in one line. For example, to create the left arm of Baxter from a JSON found in the `resources` directory of the repo:
+
+```
+baxter_left_arm_chain = Chain.from_json_file("../resources/baxter/baxter_left_arm.json")
+```
+
 ## Creating a chain from a URDF file
 One great feature of IKPy is that you can create your chains from a URDF file. If your file is URDF-compliant, it will work!
 ```
