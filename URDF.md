@@ -27,3 +27,14 @@ To achieve this, the import function uses the parameter `base_elements`.
 
 # Specifying a chain mask
 
+In IKPy, you can activate or deactivate at will some links
+
+For example, in a 4 links Chain, by specifying the mask :
+```
+[True, True, False, True]
+```
+You will activate every link, but the third one :
+![](https://github.com/Phylliade/ikpy/blob/master/tutorials/assets/link-mask.png)
+
+To use the link, mask, use the parameter `active_links_mask` when creating the [Chain](http://ikpy.readthedocs.org/en/latest/chain.html) object.
+
