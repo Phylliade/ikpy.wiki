@@ -6,7 +6,11 @@ You can test a live version in the corresponding [IPython Notebook](https://gith
 # The Chain object
 
 The [`Chain`](https://github.com/Phylliade/ikpy/blob/master/src/ikpy/chain.py) is the main object you will work with : It is a list of links you can move, inspect, and plot.
+There are multiple ways to create the object:
 
+* From pre-created JSONs
+* From a URDF file
+* Manually
 
 ## Importing a pre-created JSON chain.
 
