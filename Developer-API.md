@@ -1,4 +1,4 @@
-# Developper API #
+# Developer API #
 
 IKPy is designed to be extended, especially on two points: 
 * New link representations: If the builtin URDF or DH links are not enough
