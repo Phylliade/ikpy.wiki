@@ -15,4 +15,4 @@
   * [Ergo Jr example](https://github.com/Phylliade/ikpy/blob/master/tutorials/Inverse%20Kinematics%20with%20ErgoJr.ipynb)
 
 
-* [Developer API](https://github.com/Phylliade/ikpy/wiki/Developper-API)
+* [Developer API](https://github.com/Phylliade/ikpy/wiki/Developer-API)
